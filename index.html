@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YourSelf: студия автопортрета на улице Алматы в Астане</title>
+<meta name="description" content="45 минут без фотографа: вы, зеркало и пульт от камеры. Будни 15 000 ₸, выходные 19 990 ₸, кадров без ограничений. Белый или чёрный фон, реквизит, можно с питомцем. Каждый день 10:00–21:00.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="YourSelf: студия автопортрета на Алматы, 2">
+<meta property="og:description" content="45 минут без фотографа, зеркало и пульт. Будни 15 000 ₸. Запись в WhatsApp.">
+<meta property="og:image" content="https://batyrhan01.github.io/yourself-studio/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://batyrhan01.github.io/yourself-studio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3f2ef">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;500&family=Noto+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f3f2ef; --p-surface: #e6e4df; --p-ink: #121212; --p-muted: #5b5a57;
+  --p-accent: #2b3440; --p-accent-ink: #f3f2ef; --p-action: #121212; --p-action-ink: #f3f2ef;
+  --p-inv-bg: #121212; --p-inv-surface: #1f2124; --p-inv-ink: #f3f2ef; --p-inv-muted: #b4b1ab;
+  --p-inv-accent: #d8b57a; --p-inv-accent-ink: #121212; --p-inv-action: #d8b57a; --p-inv-action-ink: #121212;
+  --font-display: "Spectral", Georgia, serif;
+  --font-text: "Noto Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.01em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+.logo { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; }
+.logo__svg, .nav__logo .logo__svg { display: block; width: 150px; height: 34px; max-height: none; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.hero .hero__bg { object-position: 50% 40%; }
+
+/* карусель coverflow (параметры из навыка sait-po-2gis) */
+.rekv { --cf-card: clamp(170px, 17vw, 240px); }
+.cf { margin-top: 0; }
+.cf__frame { position: relative; overflow: hidden; padding: 24px 0; outline: none; cursor: grab; touch-action: pan-y; perspective: calc(var(--cf-card) * 3); }
+.cf__frame:active { cursor: grabbing; }
+.cf__frame:focus-visible { box-shadow: inset 0 0 0 2px var(--p-inv-accent); }
+.cf__stage { position: relative; height: var(--cf-card); transform-style: preserve-3d; user-select: none; }
+.cf__card { position: absolute; left: 50%; top: 0; width: var(--cf-card); aspect-ratio: 1; overflow: hidden; border-radius: 16px; background: #2a2b2d; box-shadow: 0 18px 40px rgba(0,0,0,.5); will-change: transform; }
+.cf__card img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.cf__nav { position: absolute; top: 50%; z-index: 200; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 999px; background: var(--p-inv-accent); color: var(--p-inv-accent-ink); cursor: pointer; transform: translateY(-50%); transition: background-color .2s, transform .15s; }
+.cf__nav:hover { background: #e4c48e; }
+.cf__nav:active { transform: translateY(-50%) scale(.94); }
+.cf__nav:focus-visible { outline: 2px solid var(--p-inv-ink); outline-offset: 2px; }
+.cf__nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cf__nav--prev { left: 0; } .cf__nav--next { right: 0; }
+.cf__info { margin-top: 8px; align-items: start; }
+.cf__sub { font-size: 15px; line-height: 22px; color: var(--muted); }
+.cf__title { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; font: 400 30px/38px var(--font-display); color: var(--ink); text-decoration: underline; text-decoration-color: var(--p-inv-accent); text-decoration-thickness: 1px; text-underline-offset: 6px; transition: text-decoration-color .2s; }
+.cf__title:hover { text-decoration-color: var(--ink); }
+.cf__info .is-in { animation: cfIn .3s ease both; }
+@keyframes cfIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.cf__meta { margin: 0; }
+.cf__meta div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 24px; }
+.cf__meta dt { color: var(--muted); }
+.cf__meta dd { margin: 0; font-weight: 600; text-align: right; }
+.cf__note { margin-top: 10px; font-size: 14px; line-height: 20px; color: var(--muted); }
+.cf__dots { display: flex; justify-content: center; gap: 4px; }
+.cf__dots button { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.cf__dots button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--ink); opacity: .3; transition: opacity .2s, background-color .2s; }
+.cf__dots button[aria-current="true"]::before { opacity: 1; background: var(--p-inv-accent); }
+
+/* 45 минут по шагам */
+.kak { transition: background-color .5s var(--ease), color .5s var(--ease); }
+.kak.is-dark { --bg: #121212; --surface: #1f2124; --ink: #f3f2ef; --muted: #b4b1ab; --line: rgba(243,242,239,.18); --action: #d8b57a; --action-ink: #121212; background: var(--bg); color: var(--ink); }
+.dial { position: relative; width: min(100%, 360px); aspect-ratio: 1; margin-top: 32px; touch-action: none; cursor: grab; }
+.dial:active { cursor: grabbing; }
+.dial svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.dial__track { fill: none; stroke: var(--line); stroke-width: 10; }
+.dial__fill { fill: none; stroke: var(--ink); stroke-width: 10; stroke-linecap: round; transition: stroke .5s; }
+.dial__tick { stroke: var(--muted); stroke-width: 1.2; }
+.dial__tick--step { stroke: var(--ink); stroke-width: 2.5; }
+.dial__knob { fill: var(--bg); stroke: var(--ink); stroke-width: 3; transition: fill .5s, stroke .5s; }
+.dial__lbl { fill: var(--muted); font: 500 13px var(--font-text); }
+.dial__min { fill: var(--ink); font: 400 56px var(--font-display); font-variant-numeric: tabular-nums; transition: fill .5s; }
+.dial__unit { fill: var(--muted); font: 400 13px var(--font-text); }
+.dial:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; border-radius: 50%; }
+.steps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; padding: 0; list-style: none; }
+.steps button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: 500 14px var(--font-text); cursor: pointer; transition: border-color .2s, background-color .2s, color .2s, transform .15s; }
+.steps button:hover { border-color: var(--ink); }
+.steps button:active { transform: scale(.97); }
+.steps button[aria-current="step"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.shag { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gutter); align-items: start; }
+.shag__pic { margin: 0; overflow: hidden; aspect-ratio: 3 / 4; background: var(--surface); }
+.shag__pic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .35s var(--ease); }
+.shag__pic img.is-out { opacity: 0; }
+.shag__t { font: 400 30px/38px var(--font-display); }
+.shag__x { margin-top: 12px; font-size: 16px; line-height: 26px; }
+.fon { display: inline-flex; margin-top: 20px; border: 1px solid var(--ink); border-radius: 999px; padding: 3px; }
+.fon[hidden] { display: none; }
+.fon button { min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: 500 14px var(--font-text); cursor: pointer; transition: background-color .2s, color .2s; }
+.fon button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* цены */
+.ptab { width: 100%; margin-top: 32px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ptab th, .ptab td { padding: 14px 0; border-bottom: 1px solid var(--line); text-align: right; font-size: 16px; line-height: 24px; }
+.ptab thead th { padding-top: 0; font-size: 14px; font-weight: 500; color: var(--muted); }
+.ptab tbody th { text-align: left; font-weight: 500; }
+.ptab td { font-weight: 600; }
+.ptab small { display: block; font-weight: 400; color: var(--muted); font-size: 14px; }
+.ceny-note { margin-top: 16px; font-size: 15px; line-height: 24px; color: var(--muted); }
+.sert { margin-top: 32px; }
+.sert p { margin-top: 8px; }
+.sert h3 { font: 400 24px/30px var(--font-display); }
+.sert p { font-size: 16px; line-height: 26px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.develop { margin: 0; overflow: hidden; height: min(700px, var(--ly-fit, 700px)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
+
+/* отзывы */
+.revs-row { margin-top: 32px; }
+.revs-pic { margin: 0; overflow: hidden; height: min(600px, var(--ly-fit, 600px)); }
+.revs-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.revs { display: grid; gap: 16px; }
+.revs > div + div { padding-top: 16px; border-top: 1px solid var(--line); }
+.revs p { font: 400 19px/27px var(--font-display); }
+.revs p + p { margin-top: 10px; font: 400 14px/20px var(--font-text); }
+
+/* как найти */
+.visit .btn-row { margin-top: 24px; }
+.open-now { margin-top: 8px; font-size: 14px; font-weight: 500; }
+.vhod { margin: 0; overflow: hidden; height: min(640px, var(--ly-fit, 640px)); }
+.vhod img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.footer__col a { text-decoration: none; }
+@media (max-width: 1023px) {
+  .revs-pic { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); }
+  .develop, .vhod { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); }
+  .shag { grid-template-columns: minmax(0, 1fr); }
+  .shag__pic { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 639px) {
+  .rekv { --cf-card: 58vw; }
+  .cf__frame { padding: 20px 0; }
+  .cf__nav, .cf__dots { display: none; }
+  .cf__title { font-size: 22px; line-height: 28px; }
+  .dial { width: min(100%, 300px); margin-inline: auto; }
+  .shag__t { font-size: 24px; line-height: 30px; }
+  .revs p { font-size: 19px; line-height: 28px; }
+  .sert h3 { font-size: 20px; line-height: 26px; }
+  .footer { padding-bottom: calc(var(--s-6) + 72px); }
+  .visit .btn { width: 100%; white-space: normal; }
+  .closing__links .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .closing__links .grid > * { grid-column: auto; min-width: 0; }
+  .closing__links .grid > .span-4 { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .cf__info .is-in { animation: none; } .kak, .shag__pic img { transition: none; } }
+</style>
+</head>
+<body>
+<!-- kind: place (студия автопортрета, сеанс 45 минут без фотографа); цвета студии вручную: белый фон циклорамы, чёрный фон и ч/б снимки, графит стены за вывеской, тёплый свет букв вывески; шрифты Spectral и Noto Sans; place hero; nav-split, footer-columns без финального блока (просьба Батархана), кнопки block, знак: логотип словом с объективом в O; моменты: picture-develops (фото в ценах), coverflow реквизита и «45 минут по шагам» -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo logo" href="#top" aria-label="YourSelf photo studio"><img class="logo__svg" src="img/logo.svg" width="150" height="34" alt=""></a>
+    <nav class="nav__links" aria-label="Разделы"><div class="nav__item"><a class="nav__link" href="#rekvizit">Реквизит</a></div><div class="nav__item"><a class="nav__link" href="#kak">Как проходит</a></div><div class="nav__item"><a class="nav__link" href="#ceny">Цены</a></div><div class="nav__item"><a class="nav__link" href="#visit">Как найти</a></div></nav>
+    <div class="nav__actions"><a class="btn btn--primary" data-wa="Здравствуйте! Хочу записаться в YourSelf на 45 минут." href="https://wa.me/77773319272" target="_blank" rel="noopener">Записаться</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="img/hero.webp" width="1800" height="900" alt="Женщина в чёрном пальто с клетчатым шарфом стоит у белого фона студии" fetchpriority="high" data-source="client" data-subject="съёмка в студии">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Студия автопортрета на улице Алматы в Астане</h1>
+        <p class="hero__lead">45 минут без фотографа: перед вами зеркало, в руке пульт от камеры. Будни 15&nbsp;000&nbsp;₸, выходные 19&nbsp;990&nbsp;₸, кадров без ограничений.</p>
+        <div class="btn-row"><a class="btn btn--primary" data-wa="Здравствуйте! Хочу записаться в YourSelf на 45 минут." href="https://wa.me/77773319272" target="_blank" rel="noopener">Записаться в WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section ground-inverse rekv" id="rekvizit" aria-labelledby="rekv-h"><div class="wrap">
+    <div class="section-head"><h2 id="rekv-h">Что взять в кадр</h2><p>Реквизит студии на её белом фоне. Листайте мышкой, пальцем или стрелками, а ссылка под фото откроет WhatsApp с готовым текстом.</p></div>
+    <div class="cf" role="region" aria-roledescription="carousel" aria-label="Реквизит студии" data-cf>
+      <div class="cf__frame" tabindex="0">
+        <div class="cf__stage">
+          <div class="cf__card" data-sub="Чёрный стул с перекрестьем на спинке" data-title="Записаться со стулом" data-prop="чёрный стул с перекрестьем"><img src="img/cf/stul.webp" width="480" height="480" alt="Чёрный деревянный стул с перекрестьем на спинке у белого фона" draggable="false"></div>
+          <div class="cf__card" data-sub="Кресло на хромированной раме, рыжая кожа" data-title="Записаться с креслом" data-prop="кресло с рыжей кожей"><img src="img/cf/kreslo.webp" width="480" height="480" alt="Кресло на хромированной раме с сиденьем из рыжей кожи" draggable="false"></div>
+          <div class="cf__card" data-sub="Высокий барный стул" data-title="Записаться с барным стулом" data-prop="барный стул"><img src="img/cf/barnyi.webp" width="480" height="480" alt="Высокий чёрный барный стул с мягким сиденьем" draggable="false"></div>
+          <div class="cf__card" data-sub="Корзина жёлтых цветов" data-title="Записаться с цветами" data-prop="корзина жёлтых цветов"><img src="img/cf/cvety.webp" width="480" height="480" alt="Плетёная корзина с жёлтыми цветами и эвкалиптом на полу студии" draggable="false"></div>
+          <div class="cf__card" data-sub="Красное сердце с руками" data-title="Записаться вдвоём" data-prop="красное сердце"><img src="img/cf/serdce.webp" width="480" height="480" alt="Мягкое красное сердце с длинными руками" draggable="false"></div>
+          <div class="cf__card" data-sub="Тиара для дня рождения" data-title="Записаться на день рождения" data-prop="тиара, у меня день рождения" data-session="45 минут, −10% именинникам"><img src="img/cf/tiara.webp" width="480" height="480" alt="Рука держит розовую тиару у белого фона" draggable="false"></div>
+          <div class="cf__card" data-sub="Розовая тележка с гортензиями" data-title="Записаться с тележкой" data-prop="тележка с цветами"><img src="img/cf/telezhka.webp" width="480" height="480" alt="Маленькая розовая тележка, полная розовых гортензий" draggable="false"></div>
+          <div class="cf__card" data-sub="Кубики «Школа» для выпускного кадра" data-title="Записаться с кубиками" data-prop="кубики «Школа»"><img src="img/cf/shkola.webp" width="480" height="480" alt="Пять белых кубиков с буквами «Школа», поставленные столбиком" draggable="false"></div>
+          <div class="cf__card" data-sub="Пульт, которым вы снимаете себя сами" data-title="Записаться на 45 минут" data-prop=""><img src="img/cf/pult.webp" width="480" height="480" alt="Рука с браслетом держит пульт от камеры" draggable="false"></div>
+        </div>
+        <button class="cf__nav cf__nav--prev" type="button" aria-label="Предыдущий реквизит"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+        <button class="cf__nav cf__nav--next" type="button" aria-label="Следующий реквизит"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5"/></svg></button>
+      </div>
+      <div class="cf__dots" data-cf-dots></div>
+      <div class="cf__info grid" aria-live="polite">
+        <div class="span-6"><p class="cf__sub" data-cf-sub>Чёрный стул с перекрестьем на спинке</p>
+        <a class="cf__title" data-cf-title href="https://wa.me/77773319272" target="_blank" rel="noopener">Записаться со стулом</a></div>
+        <div class="span-6 start-7">
+          <dl class="cf__meta">
+            <div><dt>Сеанс</dt><dd data-cf-session>45 минут, от 15 000 ₸</dd></div>
+            <div><dt>Кадров</dt><dd>без ограничений</dd></div>
+            <div><dt>Открыто</dt><dd>каждый день 10:00–21:00</dd></div>
+          </dl>
+          <p class="cf__note">В выходные 19 990 ₸. Прайс студии, август 2026.</p>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section kak" id="kak" aria-labelledby="kak-h"><div class="wrap"><div class="grid grid--top">
+    <div class="span-5">
+      <div class="section-head"><h2 id="kak-h">Как проходят 45 минут</h2><p>Потяните точку по кругу или выберите шаг. Шаги взяты из правил студии и отзывов гостей в 2ГИС.</p></div>
+      <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Минута сеанса" aria-valuemin="0" aria-valuemax="45" aria-valuenow="0" aria-valuetext="0 минут: приходите">
+        <svg viewBox="0 0 300 300" aria-hidden="true">
+          <circle class="dial__track" cx="150" cy="150" r="120"/>
+          <circle class="dial__fill" id="dial-fill" cx="150" cy="150" r="120" transform="rotate(-90 150 150)"/>
+          <g id="dial-ticks"></g>
+          <text class="dial__min" id="dial-min" x="150" y="160" text-anchor="middle">0</text>
+          <text class="dial__unit" x="150" y="188" text-anchor="middle">минут из 45</text>
+          <circle class="dial__knob" id="dial-knob" cx="150" cy="30" r="14"/>
+        </svg>
+      </div>
+      <ul class="steps" id="steps"></ul>
+    </div>
+    <div class="shag span-6 start-7" aria-live="polite">
+      <figure class="shag__pic"><img id="shag-img" src="img/vhod-svet.webp" width="900" height="1200" alt="Женщина в белом костюме на тёмном фоне студии" loading="lazy" data-source="client" data-subject="съёмка в студии"></figure>
+      <div>
+        <p class="shag__t" id="shag-t">Приходите</p>
+        <p class="shag__x" id="shag-x">Приходите вовремя и берите сменную обувь. Администратор поможет заклеить подошву скотчем, чтобы не испачкать фон.</p>
+        <div class="fon" id="fon" role="group" aria-label="Фон" hidden><button type="button" aria-pressed="true" data-fon="belyi">Белый фон</button><button type="button" aria-pressed="false" data-fon="chernyi">Чёрный фон</button></div>
+      </div>
+    </div>
+  </div></div></section>
+
+  <section class="section ground-surface" id="ceny" aria-labelledby="ceny-h"><div class="wrap"><div class="grid grid--top">
+    <div class="span-5">
+      <div class="section-head"><h2 id="ceny-h">Цены на сеанс</h2><p>Один слот 45 минут. Кадров сколько успеете, обработка цветная или чёрно-белая на выбор.</p></div>
+      <table class="ptab">
+        <thead><tr><th scope="col"><span class="visually-hidden">Сеанс</span></th><th scope="col">Пн–пт</th><th scope="col">Сб, вс, праздники</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 слот<small>45 минут</small></th><td>15 000 ₸</td><td>19 990 ₸</td></tr>
+          <tr><th scope="row">2 слота<small>90 минут</small></th><td>30 000 ₸</td><td>39 980 ₸</td></tr>
+        </tbody>
+      </table>
+      <p class="ceny-note">Именинникам скидка 10%. Запись по 100% предоплате, оплата наличными или переводом. Прайс студии, август 2026.</p>
+    </div>
+    <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/develop.webp" width="1000" height="1333" alt="Женщина в чёрном платье и перчатке в клетку на тёмном фоне, на полу шахматная клетка" loading="lazy" data-source="client" data-subject="съёмка в студии"></figure>
+  </div></div></section>
+
+  <section class="section" id="otzyvy" style="--hm: 2" aria-labelledby="otzyvy-h"><div class="wrap">
+    <div class="section-head"><h2 id="otzyvy-h">Оценка 5,0 в 2ГИС</h2><p>225 оценок и 135 отзывов. Ниже четыре из них своими словами.</p></div>
+    <div class="grid grid--top revs-row">
+      <div class="span-6"><div class="revs">
+        <div><p>Необычный формат: можно расслабиться и самой поймать красивые кадры. Обещает вернуться.</p><p class="muted">Элина Джемилова, 12 ноября 2026</p></div>
+        <div><p>Пришли всей семьёй. Никто не мешал, снимались в своём темпе, а когда не знали, как встать, смотрели идеи поз на стене.</p><p class="muted">aaiinaaaz eginbaeva, 6 августа 2026</p></div>
+        <div><p>Удобно, что светом управляешь с пульта и не надо каждый раз подходить к оборудованию.</p><p class="muted">Zhan, 15 июня 2026</p></div>
+        <div><p>Пришли в день бракосочетания. Администратор всё объяснила и показала, фото получились отличные.</p><p class="muted">Егор е, 27 июня 2026</p></div>
+      </div>
+      <div class="sert"><h3>Подарочный сертификат</h3><p>Электронный приходит с QR-кодом, его можно подарить в тот же день. Бумажный лежит в конверте с лентой. Действует 60 дней. <a class="link" data-wa="Здравствуйте! Сколько стоит подарочный сертификат YourSelf?" href="https://wa.me/77773319272" target="_blank" rel="noopener">Спросить цену сертификата</a></p></div></div>
+      <figure class="revs-pic span-6 start-7"><img src="img/kletka.webp" width="900" height="1200" alt="Две женщины, в белом и в чёрном, стоят спиной к спине на шахматном полу" loading="lazy" data-source="client" data-subject="съёмка в студии"></figure>
+    </div>
+  </div></section>
+
+  <section class="section ground-surface" id="visit" data-place="visit" aria-labelledby="visit-h"><div class="wrap"><div class="grid grid--top">
+    <div class="visit span-6">
+      <div class="visit__head"><h2 id="visit-h">Как найти студию</h2></div>
+      <div class="visit__cols">
+        <div class="visit__col stack-4"><address class="visit__address">ул. Алматы, 2, цокольный этаж<br>Есиль, вход НП 19</address><p><a class="link" href="https://2gis.kz/astana/firm/70000001069592044" target="_blank" rel="noopener">Маршрут в 2ГИС</a></p><p><a class="link" href="tel:+77773319272">+7 777 331-92-72</a></p></div>
+        <div class="visit__col"><dl class="hours"><dt>Каждый день</dt><dd>10:00–21:00</dd></dl><p class="open-now" id="open-now" hidden></p></div>
+      </div>
+      <ul class="visit__rows"><li><span>Вывеска</span><span>YOURSELF photo studio, в доме есть другая фотостудия</span></li><li><span>Рядом</span><span>Дворец единоборств, 450 м</span></li><li><span>Парковка</span><span>12 бесплатных мест</span></li><li><span>Оплата</span><span>наличные, перевод с карты</span></li></ul>
+      <div class="btn-row"><a class="btn btn--primary" data-wa="Здравствуйте! Хочу записаться в YourSelf. Какое время свободно?" href="https://wa.me/77773319272" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+    </div>
+    <figure class="vhod span-6 start-7"><img src="img/vyveska.webp" width="900" height="1200" alt="Вывеска YOURSELF photo studio с тёплой подсветкой букв на тёмной стене" loading="lazy" data-source="client" data-subject="вывеска"></figure>
+  </div></div></section>
+</main>
+<footer class="footer footer--dark ground-inverse" id="contact"><div class="wrap">
+  <div class="closing__links">
+    <div class="grid">
+      <div class="span-4 stack-4"><a class="logo logo--foot" href="#top" aria-label="YourSelf, наверх"><img class="logo__svg" src="img/logo-light.svg" width="150" height="34" alt=""></a><p class="footer__lede">Студия автопортрета без фотографа на улице Алматы, 2.</p></div>
+      <div class="span-2 footer__col"><h3>Студия</h3><ul><li><a href="#rekvizit">Реквизит</a></li><li><a href="#ceny">Цены</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Гостям</h3><ul><li><a href="#kak">Как проходит</a></li><li><a href="#visit">Как найти</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Связь</h3><ul><li><a href="https://wa.me/77773319272" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+77773319272">Позвонить</a></li></ul></div>
+      <div class="span-2 footer__col"><h3>Ссылки</h3><ul><li><a href="https://www.instagram.com/yourself.kaz/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://2gis.kz/astana/firm/70000001069592044" target="_blank" rel="noopener">2ГИС</a></li></ul></div>
+    </div>
+  </div>
+  <div class="footer__legal"><span>&copy; 2026 YourSelf photo studio, ул. Алматы, 2, Астана</span><span>Фото из Instagram студии и 2ГИС</span></div>
+</div></footer>
+<nav class="actionbar" aria-label="Быстрая запись"><a class="btn btn--primary" data-wa="Здравствуйте! Хочу записаться в YourSelf на 45 минут." href="https://wa.me/77773319272" target="_blank" rel="noopener">Записаться в WhatsApp</a></nav>
+<script>
+(function () {
+  var WA = 'https://wa.me/77773319272';
+  function wa(text) { return WA + '?text=' + encodeURIComponent(text); }
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa(a.dataset.wa); });
+  window.ysWa = wa;
+
+  // открыто сейчас: время Астаны (UTC+5), каждый день 10:00–21:00
+  var on = document.getElementById('open-now');
+  var now = new Date(), d = new Date(now.getTime() + (now.getTimezoneOffset() + 300) * 60000), m = d.getHours() * 60 + d.getMinutes();
+  var open = m >= 600 && m < 1260;
+  on.textContent = open ? 'Сейчас открыто, до 21:00' : 'Сейчас закрыто, откроется в 10:00';
+  on.hidden = false;
+})();
+</script>
+<script>
+(function () {
+  var STEPS = [
+    { m: 0, t: 'Приходите', x: 'Приходите вовремя и берите сменную обувь. Администратор поможет заклеить подошву скотчем, чтобы не испачкать фон.', img: 'img/vhod-svet.webp', alt: 'Женщина в белом костюме на тёмном фоне студии' },
+    { m: 2, t: 'Белый или чёрный фон', x: 'Фон выбирают заранее. Переключите ниже и посмотрите, как меняется кадр.', fon: true },
+    { m: 5, t: 'Зеркало и пульт', x: 'Перед вами зеркало, в руке пульт от камеры: видите себя и нажимаете, когда кадр нравится. Свет тоже переключается с пульта, музыку включает колонка с Алисой.', img: 'img/zerkalo.webp', alt: 'Большое зеркало на полу студии, рядом софтбокс и вентилятор' },
+    { m: 15, t: 'Идеи поз на стене', x: 'Не знаете, как встать? На стене висят снимки гостей в рамках: повторите позу или придумайте свою.', img: 'img/stena.webp', alt: 'Стена с чёрно-белыми снимками гостей в чёрных и белых рамках' },
+    { m: 30, t: 'Реквизит и питомец', x: 'Стулья, цветы, тиара, сердце, тележка. С собакой или кошкой тоже можно: студия pet-friendly.', img: 'img/pet.webp', alt: 'Девушка в белой майке и джинсах держит на руках кошку у светлого фона' },
+    { m: 45, t: 'Цвет или ч/б', x: 'Сеанс закончился. Выбираете обработку: цветную или чёрно-белую. Кадров столько, сколько успели снять.', img: 'img/konec.webp', alt: 'Женщина в чёрном платье с длинным шлейфом на шахматном полу' },
+    { m: 45, after: true, t: 'Фото в тот же день', x: 'По отзывам в 2ГИС снимки присылают через 20 минут, иногда через пару часов.', img: 'img/posle.webp', alt: 'Женщина в белом пальто с чёрным шарфом на тёмном фоне' }
+  ];
+  var FON = { belyi: { img: 'img/belyi.webp', alt: 'Женщина в чёрном пальто и сапогах на белом фоне' }, chernyi: { img: 'img/chernyi.webp', alt: 'Женщина в длинном белом костюме на чёрном фоне' } };
+  var R = 120, C = 2 * Math.PI * R;
+  var sec = document.getElementById('kak'), dial = document.getElementById('dial'), fill = document.getElementById('dial-fill'), knob = document.getElementById('dial-knob');
+  var minEl = document.getElementById('dial-min'), ticks = document.getElementById('dial-ticks'), list = document.getElementById('steps');
+  var img = document.getElementById('shag-img'), tEl = document.getElementById('shag-t'), xEl = document.getElementById('shag-x'), fonBox = document.getElementById('fon');
+  var fon = 'belyi', cur = -1, val = 0, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  fill.setAttribute('stroke-dasharray', C); fill.setAttribute('stroke-dashoffset', C);
+  for (var i = 0; i < 45; i++) {
+    var a = i / 45 * 2 * Math.PI - Math.PI / 2, isStep = STEPS.some(function (s) { return s.m === i; });
+    var l = document.createElementNS('http://www.w3.org/2000/svg', 'line'), r1 = isStep ? 98 : 104, r2 = 110;
+    l.setAttribute('x1', 150 + r1 * Math.cos(a)); l.setAttribute('y1', 150 + r1 * Math.sin(a));
+    l.setAttribute('x2', 150 + r2 * Math.cos(a)); l.setAttribute('y2', 150 + r2 * Math.sin(a));
+    l.setAttribute('class', 'dial__tick' + (isStep ? ' dial__tick--step' : '')); ticks.appendChild(l);
+  }
+  var btns = STEPS.map(function (s, k) {
+    var li = document.createElement('li'), b = document.createElement('button');
+    b.type = 'button'; b.textContent = s.after ? 'После' : s.m + ' мин';
+    b.setAttribute('aria-label', (s.after ? 'После сеанса' : s.m + ' минут') + ': ' + s.t);
+    b.addEventListener('click', function () { setVal(s.m, k); });
+    li.appendChild(b); list.appendChild(li); return b;
+  });
+  function stepFor(v) { var k = 0; STEPS.forEach(function (s, j) { if (!s.after && s.m <= v) k = j; }); return k; }
+  function swap(src, alt) {
+    if (img.getAttribute('src') === src) return;
+    if (still) { img.src = src; img.alt = alt; return; }
+    img.classList.add('is-out');
+    setTimeout(function () { img.src = src; img.alt = alt; img.onload = function () { img.classList.remove('is-out'); }; if (img.complete) img.classList.remove('is-out'); }, 200);
+  }
+  function show(k) {
+    var s = STEPS[k];
+    if (k !== cur) {
+      cur = k; tEl.textContent = s.t; xEl.textContent = s.x; fonBox.hidden = !s.fon;
+      btns.forEach(function (b, j) { if (j === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    }
+    var pic = s.fon ? FON[fon] : s;
+    swap(pic.img, pic.alt);
+    sec.classList.toggle('is-dark', !!s.fon && fon === 'chernyi');
+  }
+  function setVal(v, forced) {
+    val = Math.max(0, Math.min(45, Math.round(v)));
+    var a = val / 45 * 2 * Math.PI - Math.PI / 2;
+    knob.setAttribute('cx', 150 + R * Math.cos(a)); knob.setAttribute('cy', 150 + R * Math.sin(a));
+    fill.setAttribute('stroke-dashoffset', C * (1 - val / 45));
+    minEl.textContent = val;
+    var k = forced != null ? forced : stepFor(val);
+    dial.setAttribute('aria-valuenow', val); dial.setAttribute('aria-valuetext', val + ' минут: ' + STEPS[k].t);
+    show(k);
+  }
+  function fromPoint(e) {
+    var r = dial.getBoundingClientRect(), x = e.clientX - (r.left + r.width / 2), y = e.clientY - (r.top + r.height / 2);
+    var ang = Math.atan2(y, x) + Math.PI / 2; if (ang < 0) ang += 2 * Math.PI;
+    var v = ang / (2 * Math.PI) * 45;
+    if (val > 38 && v < 7) v = 45; else if (val < 7 && v > 38) v = 0;
+    setVal(v);
+  }
+  var dragging = false;
+  dial.addEventListener('pointerdown', function (e) { dragging = true; try { dial.setPointerCapture(e.pointerId); } catch (x) {} fromPoint(e); });
+  dial.addEventListener('pointermove', function (e) { if (dragging) fromPoint(e); });
+  dial.addEventListener('pointerup', function () { dragging = false; });
+  dial.addEventListener('pointercancel', function () { dragging = false; });
+  dial.addEventListener('keydown', function (e) {
+    var by = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 5, PageDown: -5 }[e.key];
+    if (e.key === 'Home') { e.preventDefault(); setVal(0); } else if (e.key === 'End') { e.preventDefault(); setVal(45); }
+    else if (by) { e.preventDefault(); setVal(val + by); }
+  });
+  fonBox.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-fon]'); if (!b) return;
+    fon = b.dataset.fon;
+    fonBox.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    show(cur);
+  });
+  setVal(0);
+})();
+</script>
+<script>
+(function () {
+  var root = document.querySelector('[data-cf]'); if (!root) return;
+  var frame = root.querySelector('.cf__frame'), cards = [].slice.call(root.querySelectorAll('.cf__card'));
+  var titleEl = root.querySelector('[data-cf-title]'), subEl = root.querySelector('[data-cf-sub]'), sessEl = root.querySelector('[data-cf-session]'), dotsEl = root.querySelector('[data-cf-dots]');
+  var count = cards.length, ROT = 44, DEPTH = 0.6, FALL = 0.56, FADE = 0.1, GAP = 0.05;
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, selected = -1;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var dots = cards.map(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Фото ' + (i + 1) + ' из ' + count + ': ' + c.dataset.sub); b.addEventListener('click', function () { goTo(i); }); dotsEl.appendChild(b); return b; });
+  function idx(p) { return ((Math.round(p) % count) + count) % count; }
+  function select(i) {
+    if (i === selected) return;
+    selected = i; var c = cards[i];
+    titleEl.textContent = c.dataset.title; subEl.textContent = c.dataset.sub;
+    sessEl.textContent = c.dataset.session || '45 минут, от 15 000 ₸';
+    var txt = 'Здравствуйте! Хочу записаться в YourSelf на 45 минут.' + (c.dataset.prop ? ' В кадр возьму: ' + c.dataset.prop + '.' : '');
+    titleEl.href = window.ysWa ? window.ysWa(txt) : 'https://wa.me/77773319272';
+    [titleEl, subEl].forEach(function (el) { el.classList.remove('is-in'); void el.offsetWidth; el.classList.add('is-in'); });
+    dots.forEach(function (d, k) { d.setAttribute('aria-current', String(k === i)); });
+    cards.forEach(function (c, k) { c.setAttribute('aria-hidden', String(k !== i)); });
+  }
+  function paint() {
+    if (!width) return; var pitch = width * (1 + GAP);
+    cards.forEach(function (card, i) {
+      var off = ((i - pos) % count + count) % count; if (off > count / 2) off -= count;
+      var d = Math.abs(off), ramp = Math.pow(d, FALL), tilt = Math.min(ROT * ramp, 82) * Math.sign(off);
+      card.style.transform = 'translateX(calc(-50% + ' + off * pitch + 'px)) translateZ(' + (-DEPTH * width * ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = Math.min(1, Math.max(0, count / 2 - d));
+      card.style.opacity = String(Math.max(0, 1 - FADE * d) * edge);
+      card.style.zIndex = String(100 - Math.round(d));
+    });
+  }
+  function settle(t) {
+    if (raf) cancelAnimationFrame(raf); target = t; select(idx(t));
+    if (still) { pos = t; paint(); return; }
+    (function step() { var r = target - pos; if (Math.abs(r) < 0.0004) { pos = target; paint(); raf = null; return; } pos += r * 0.16; paint(); raf = requestAnimationFrame(step); })();
+  }
+  function goTo(i) { settle(i + Math.round((target - i) / count) * count); }
+  function nudge(by) { settle(Math.round(target) + by); }
+  root.querySelector('.cf__nav--prev').addEventListener('click', function () { nudge(-1); });
+  root.querySelector('.cf__nav--next').addEventListener('click', function () { nudge(1); });
+  frame.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { e.preventDefault(); nudge(-1); } else if (e.key === 'ArrowRight') { e.preventDefault(); nudge(1); } });
+  frame.addEventListener('pointerdown', function (e) { if (e.target.closest('.cf__nav')) return; if (raf) { cancelAnimationFrame(raf); raf = null; } try { frame.setPointerCapture(e.pointerId); } catch (x) {} target = pos; drag = { id: e.pointerId, x: e.clientX, pos: pos, v: 0, t: performance.now() }; });
+  frame.addEventListener('pointermove', function (e) { if (!drag || drag.id !== e.pointerId) return; var pitch = width * (1 + GAP); if (!pitch) return; var now = performance.now(), prev = pos; pos = drag.pos - (e.clientX - drag.x) / pitch; drag.v = (pos - prev) / Math.max(now - drag.t, 1) * 1000; drag.t = now; select(idx(pos)); paint(); });
+  function end(e) { if (!drag || drag.id !== e.pointerId) return; var carried = Math.max(-2, Math.min(2, drag.v * 0.18)); drag = null; settle(Math.round(pos + carried)); }
+  frame.addEventListener('pointerup', end); frame.addEventListener('pointercancel', end);
+  function measure() { width = cards[0].offsetWidth; paint(); }
+  new ResizeObserver(measure).observe(frame); measure(); select(0);
+})();
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
